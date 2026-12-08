@@ -31,7 +31,7 @@
 	"dependencies": {
 		"dotenv": "18.0.10",
 		"glob": "14.0.8",
-		"jimp": "1.7.0"
+		"jimp": "2.3.0"
 	},
 	"devDependencies": {},
 	"private": true
