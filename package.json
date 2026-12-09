@@ -30,7 +30,7 @@
 	},
 	"dependencies": {
 		"dotenv": "18.0.10",
-		"glob": "14.0.9",
+		"glob": "15.0.3",
 		"jimp": "2.3.0"
 	},
 	"devDependencies": {},
